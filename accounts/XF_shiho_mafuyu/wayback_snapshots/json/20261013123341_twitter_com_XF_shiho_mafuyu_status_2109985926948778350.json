@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2109985926948778350",
+    "created_at": "2026-10-13T12:33:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T13:33:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109985926948778350"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2010190899989622786",
+          "start": 3,
+          "username": "dddw520123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109985926948778350",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109868517415927941",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dddw520123: 以前我也是浦西臭，后来用了香批水，老公连烟都不吸了，天天都来吸我的批。有次用了出去，一群蝴蝶围着我转，哎呀讨厌，不是花，是批啦。我闺蜜知道了之后也和我借用了一些，然后我们去看她的植物人老公，一进病房她那个昏迷五年的老公立马跳起来吸她的批，能帮助植…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2109985926948778350",
+        "created_at": "2026-10-13T12:33:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:33:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109985926948778350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2010190899989622786",
+              "start": 3,
+              "username": "dddw520123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109985926948778350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109868517415927941",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dddw520123: 以前我也是浦西臭，后来用了香批水，老公连烟都不吸了，天天都来吸我的批。有次用了出去，一群蝴蝶围着我转，哎呀讨厌，不是花，是批啦。我闺蜜知道了之后也和我借用了一些，然后我们去看她的植物人老公，一进病房她那个昏迷五年的老公立马跳起来吸她的批，能帮助植…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010190899989622786",
+        "conversation_id": "2109868517415927941",
+        "created_at": "2026-10-13T04:47:08.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:47:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109868517415927941"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109868517415927941",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 47845,
+          "like_count": 809,
+          "quote_count": 16,
+          "reply_count": 130,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "以前我也是浦西臭，后来用了香批水，老公连烟都不吸了，天天都来吸我的批。有次用了出去，一群蝴蝶围着我转，哎呀讨厌，不是花，是批啦。我闺蜜知道了之后也和我借用了一些，然后我们去看她的植物人老公，一进病房她那个昏迷五年的老公立马跳起来吸她的批，能帮助植物人苏醒也是一件善事啦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2109985926948778350",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 224,
+          "like_count": 6702,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2719
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T03:24:04.000Z",
+        "description": "我就是个蛋，别跟蛋计较",
+        "id": "2010190899989622786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109985205281038528",
+        "name": "蛋蛋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010190899989622786/1768103185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107513221108387840/uW9HlAKT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 30,
+          "like_count": 131,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 100
+        },
+        "url": "",
+        "username": "dddw520123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

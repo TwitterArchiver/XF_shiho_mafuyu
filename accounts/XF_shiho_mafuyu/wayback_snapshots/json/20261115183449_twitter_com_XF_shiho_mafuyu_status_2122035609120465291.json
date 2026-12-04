@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2122035609120465291",
+    "created_at": "2026-11-15T18:34:49.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T19:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122035609120465291"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dopperu_ben2/s…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/dopperu_ben2/status/2121971815404945832",
+          "start": 25,
+          "url": "https://t.co/8Gsjf4drP1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122035609120465291",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121971815404945832",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操刷到这个，我感觉特别好看，这个，我哭了，w酱 https://t.co/8Gsjf4drP1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2121970839390429184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFmaoAAwE2j.jpg",
+        "width": 2606
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121970839348461569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFcaQAEakaH.jpg",
+        "width": 2605
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121970839361114112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFfbUAAa4dj.jpg",
+        "width": 2606
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121970839344349185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFbbgAEBk-h.jpg",
+        "width": 2606
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121970839361077248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFfawAAJslY.jpg",
+        "width": 2605
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121970839386234881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLBPFlaoAEuS_C.jpg",
+        "width": 2606
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2122035609120465291",
+        "created_at": "2026-11-15T18:34:49.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122035609120465291"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dopperu_ben2/s…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/dopperu_ben2/status/2121971815404945832",
+              "start": 25,
+              "url": "https://t.co/8Gsjf4drP1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122035609120465291",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121971815404945832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操刷到这个，我感觉特别好看，这个，我哭了，w酱 https://t.co/8Gsjf4drP1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121970839390429184",
+            "3_2121970839348461569",
+            "3_2121970839361114112",
+            "3_2121970839344349185",
+            "3_2121970839361077248",
+            "3_2121970839386234881"
+          ]
+        },
+        "author_id": "1857001658221240320",
+        "conversation_id": "2121971815404945832",
+        "created_at": "2026-11-15T14:21:19.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:21:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121971815404945832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/1",
+              "media_key": "3_2121970839390429184",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            },
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/2",
+              "media_key": "3_2121970839348461569",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            },
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/3",
+              "media_key": "3_2121970839361114112",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            },
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/4",
+              "media_key": "3_2121970839344349185",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            },
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/5",
+              "media_key": "3_2121970839361077248",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            },
+            {
+              "display_url": "pic.x.com/TRo5CZXLhe",
+              "end": 30,
+              "expanded_url": "https://x.com/dopperu_ben2/status/2121971815404945832/photo/6",
+              "media_key": "3_2121970839386234881",
+              "start": 7,
+              "url": "https://t.co/TRo5CZXLhe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121971815404945832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121970839390429184"
+          },
+          {
+            "media_key": "3_2121970839348461569"
+          },
+          {
+            "media_key": "3_2121970839361114112"
+          },
+          {
+            "media_key": "3_2121970839344349185"
+          },
+          {
+            "media_key": "3_2121970839361077248"
+          },
+          {
+            "media_key": "3_2121970839386234881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 245,
+          "impression_count": 10123,
+          "like_count": 1632,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 246
+        },
+        "reply_settings": "following",
+        "text": "试一试，再揭 https://t.co/TRo5CZXLhe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2122035609120465291",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1794161242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 217,
+          "like_count": 7000,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 2862
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-14T10:04:42.000Z",
+        "description": "20↑♀ 🇨🇳 Chinese，外语不好，我会用翻译器看消息。\narknights:Favorite❤️弑君者Crownslayer.请不要提及cp倾向。一张图里有两个人不代表就是情侣，谢谢。\n無断転載禁止，🚫AI使用禁止，Do Not Repost.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/10906889",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/10906889",
+                "start": 0,
+                "url": "https://t.co/HSZmPnwcLi"
+              }
+            ]
+          }
+        },
+        "id": "1857001658221240320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121971815404945832",
+        "name": "Doppel🍓",
+        "pinned_tweet_id": "2052828984476569708",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1857001658221240320/1784122410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081437302279278592/soOVkcj7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36575,
+          "following_count": 114,
+          "like_count": 1461,
+          "listed_count": 170,
+          "media_count": 552,
+          "tweet_count": 973
+        },
+        "url": "https://t.co/HSZmPnwcLi",
+        "username": "dopperu_ben2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

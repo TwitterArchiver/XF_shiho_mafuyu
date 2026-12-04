@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113572269670674432"
+      ],
+      "media_source_tweet_id": [
+        "2113572341481648499"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2113662226943107488",
+    "created_at": "2026-10-23T16:01:59.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T17:01:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113662226943107488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1755365122162216960",
+          "start": 3,
+          "username": "nolly_brazzzzz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/F5cMdqezO5",
+          "end": 100,
+          "expanded_url": "https://x.com/nolly_brazzzzz/status/2113572341481648499/video/1",
+          "media_key": "13_2113572269670674432",
+          "start": 77,
+          "url": "https://t.co/F5cMdqezO5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113662226943107488",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2113572269670674432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 118
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113572341481648499",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @nolly_brazzzzz: Keep on leaking for my dirty dirty dirty socks and soles https://t.co/F5cMdqezO5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33666,
+        "height": 1280,
+        "media_key": "13_2113572269670674432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113572269670674432/img/VaKUSrUFjQD_rUCn.jpg",
+        "public_metrics": {
+          "view_count": 234757
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113572269670674432/vid/avc1/320x694/0-mVV182gnbBFyFs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113572269670674432/vid/avc1/480x1040/mQ-Gg61TccVWmK9G.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113572269670674432/vid/avc1/590x1280/Cp37-UIezugxE9YV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113572269670674432/pl/AsiNH1QExK0BnfF5.m3u8"
+          }
+        ],
+        "width": 590
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113572269670674432"
+          ],
+          "media_source_tweet_id": [
+            "2113572341481648499"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2113662226943107488",
+        "created_at": "2026-10-23T16:01:59.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:01:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113662226943107488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1755365122162216960",
+              "start": 3,
+              "username": "nolly_brazzzzz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/F5cMdqezO5",
+              "end": 100,
+              "expanded_url": "https://x.com/nolly_brazzzzz/status/2113572341481648499/video/1",
+              "media_key": "13_2113572269670674432",
+              "start": 77,
+              "url": "https://t.co/F5cMdqezO5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113662226943107488",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2113572269670674432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 118
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113572341481648499",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @nolly_brazzzzz: Keep on leaking for my dirty dirty dirty socks and soles https://t.co/F5cMdqezO5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113572269670674432"
+          ]
+        },
+        "author_id": "1755365122162216960",
+        "conversation_id": "2113572341481648499",
+        "created_at": "2026-10-23T10:04:49.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T11:04:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113572341481648499"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F5cMdqezO5",
+              "end": 80,
+              "expanded_url": "https://x.com/nolly_brazzzzz/status/2113572341481648499/video/1",
+              "media_key": "13_2113572269670674432",
+              "start": 57,
+              "url": "https://t.co/F5cMdqezO5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113572341481648499",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2113572269670674432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1086,
+          "impression_count": 397323,
+          "like_count": 1552,
+          "quote_count": 83,
+          "reply_count": 149,
+          "retweet_count": 118
+        },
+        "reply_settings": "everyone",
+        "text": "Keep on leaking for my dirty dirty dirty socks and soles https://t.co/F5cMdqezO5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2113662226943107488",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 214,
+          "like_count": 6736,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2742
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-07T22:57:41.000Z",
+        "description": "5'11 -🦶🏾10 | PreMades/Customs/Skypes📱 | No meet ups 🚫| Brat",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sent.bio/nollybrat",
+                "end": 23,
+                "expanded_url": "https://sent.bio/nollybrat",
+                "start": 0,
+                "url": "https://t.co/cIY4o9Luil"
+              }
+            ]
+          }
+        },
+        "id": "1755365122162216960",
+        "is_identity_verified": false,
+        "location": "Ig: goddess_nollybrat",
+        "most_recent_tweet_id": "2113572341481648499",
+        "name": "Goddess Nolly",
+        "pinned_tweet_id": "2091655290450001959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755365122162216960/1756987076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1876296005840240640/k7OINYFO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9836,
+          "following_count": 67,
+          "like_count": 943,
+          "listed_count": 17,
+          "media_count": 342,
+          "tweet_count": 831
+        },
+        "url": "https://t.co/cIY4o9Luil",
+        "username": "nolly_brazzzzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

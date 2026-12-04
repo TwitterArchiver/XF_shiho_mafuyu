@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2113292438437847387",
+    "created_at": "2026-10-22T15:32:35.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:32:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113292438437847387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1879762525182459904",
+          "start": 3,
+          "username": "aeternuslie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113292438437847387",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 54
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112604325675409754",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aeternuslie: 好羡慕健全逼同学，感觉当一辈子傻逼虽然人生没有什么意义但是傻乐也是乐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2113292438437847387",
+        "created_at": "2026-10-22T15:32:35.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113292438437847387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1879762525182459904",
+              "start": 3,
+              "username": "aeternuslie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113292438437847387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112604325675409754",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aeternuslie: 好羡慕健全逼同学，感觉当一辈子傻逼虽然人生没有什么意义但是傻乐也是乐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1879762525182459904",
+        "conversation_id": "2112604325675409754",
+        "created_at": "2026-10-20T17:58:16.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112604325675409754"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112604325675409754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 8643,
+          "like_count": 420,
+          "quote_count": 1,
+          "reply_count": 32,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "好羡慕健全逼同学，感觉当一辈子傻逼虽然人生没有什么意义但是傻乐也是乐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2113292438437847387",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 215,
+          "like_count": 6730,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2737
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T05:28:17.000Z",
+        "description": "🚪52\n这里是小泪呀～(・ω・)ノ 随便发发。\n可以找我提问互动呀！\nhttps://t.co/REMyLga0P1",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aeternuslie",
+                "end": 58,
+                "expanded_url": "https://ngl.link/aeternuslie",
+                "start": 35,
+                "url": "https://t.co/REMyLga0P1"
+              }
+            ]
+          }
+        },
+        "id": "1879762525182459904",
+        "is_identity_verified": false,
+        "location": "距離你5.2km",
+        "most_recent_tweet_id": "2113274851012002217",
+        "name": "Lie",
+        "pinned_tweet_id": "2084911447973470652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879762525182459904/1785697433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107152190825476096/weXYs5P8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1630,
+          "following_count": 45,
+          "like_count": 1249,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 738
+        },
+        "url": "",
+        "username": "aeternuslie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

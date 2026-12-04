@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109239629912358912"
+      ],
+      "media_source_tweet_id": [
+        "2109239673776427060"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2109604493767889267",
+    "created_at": "2026-10-12T11:18:00.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T12:18:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109604493767889267"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 19,
+          "tag": "ヤクねこ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1623298111165829120",
+          "start": 3,
+          "username": "Sabano_sioyak"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8iy3h2y9Hd",
+          "end": 64,
+          "expanded_url": "https://x.com/Sabano_sioyak/status/2109239673776427060/video/1",
+          "media_key": "13_2109239629912358912",
+          "start": 41,
+          "url": "https://t.co/8iy3h2y9Hd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109604493767889267",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2109239629912358912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1039
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109239673776427060",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sabano_sioyak: #ヤクねこ \nめっちゃ画質悪いかもしれない https://t.co/8iy3h2y9Hd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10000,
+        "height": 1080,
+        "media_key": "13_2109239629912358912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109239629912358912/img/KAFrAcST4HBJvBG7.jpg",
+        "public_metrics": {
+          "view_count": 33127
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239629912358912/vid/avc1/320x320/ZyyHGc5eJ0H0sfjD.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239629912358912/vid/avc1/1080x1080/3Vh1AnmZqtohYpP1.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239629912358912/vid/avc1/720x720/NZbhSM0LIKNYz0na.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239629912358912/vid/avc1/540x540/qEJVZ2t_vAOGaYKX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109239629912358912/pl/_Fu92B9PHNgIvXPS.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109239629912358912"
+          ],
+          "media_source_tweet_id": [
+            "2109239673776427060"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2109604493767889267",
+        "created_at": "2026-10-12T11:18:00.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:18:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109604493767889267"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "ヤクねこ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1623298111165829120",
+              "start": 3,
+              "username": "Sabano_sioyak"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8iy3h2y9Hd",
+              "end": 64,
+              "expanded_url": "https://x.com/Sabano_sioyak/status/2109239673776427060/video/1",
+              "media_key": "13_2109239629912358912",
+              "start": 41,
+              "url": "https://t.co/8iy3h2y9Hd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109604493767889267",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109239629912358912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1039
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109239673776427060",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sabano_sioyak: #ヤクねこ \nめっちゃ画質悪いかもしれない https://t.co/8iy3h2y9Hd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109239629912358912"
+          ]
+        },
+        "author_id": "1623298111165829120",
+        "conversation_id": "2109239673776427060",
+        "created_at": "2026-10-11T11:08:20.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:08:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109239673776427060"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "ヤクねこ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8iy3h2y9Hd",
+              "end": 45,
+              "expanded_url": "https://x.com/Sabano_sioyak/status/2109239673776427060/video/1",
+              "media_key": "13_2109239629912358912",
+              "start": 22,
+              "url": "https://t.co/8iy3h2y9Hd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109239673776427060",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109239629912358912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1286,
+          "impression_count": 69499,
+          "like_count": 9970,
+          "quote_count": 13,
+          "reply_count": 8,
+          "retweet_count": 1039
+        },
+        "reply_settings": "everyone",
+        "text": "#ヤクねこ \nめっちゃ画質悪いかもしれない https://t.co/8iy3h2y9Hd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2109604493767889267",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 221,
+          "like_count": 6667,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2697
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-08T12:30:17.000Z",
+        "description": "ほんとに好きな物を色々と描きます。\n  アイコン描いてくれた人→@masyu_1023\nヘッダーはじいちゃん",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "masyu_1023"
+              }
+            ]
+          }
+        },
+        "id": "1623298111165829120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109597408523063770",
+        "name": "鯖の塩焼きDX",
+        "pinned_tweet_id": "1744990530193563818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1623298111165829120/1702394904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1722333075995324416/3kO4f_a6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 385,
+          "following_count": 42,
+          "like_count": 13388,
+          "listed_count": 0,
+          "media_count": 328,
+          "tweet_count": 809
+        },
+        "url": "",
+        "username": "Sabano_sioyak",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

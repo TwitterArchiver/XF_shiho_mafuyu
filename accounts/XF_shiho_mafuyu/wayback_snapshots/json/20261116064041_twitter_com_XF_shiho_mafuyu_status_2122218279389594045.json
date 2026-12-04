@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2122218279389594045",
+    "created_at": "2026-11-16T06:40:41.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:40:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122218279389594045"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xf_shiho_mafuy…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/xf_shiho_mafuyu/status/2122036417446682811",
+          "start": 38,
+          "url": "https://t.co/fpTeMilvgs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122218279389594045",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122036417446682811",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我觉得这里少数人懂我的幽默，后面那个转刀，是之前很火的曼尼汉堡店，追逐战， https://t.co/fpTeMilvgs"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 56516,
+        "height": 720,
+        "media_key": "13_2122036146062630912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122036146062630912/img/1qlfH7wi5mghHze7.jpg",
+        "public_metrics": {
+          "view_count": 47
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122036146062630912/vid/avc1/320x320/fRrBhLTXDvSYlVKj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122036146062630912/vid/avc1/540x540/5HF6z5gpLXKp4TKS.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122036146062630912/vid/avc1/720x720/KNstq2YbMkdZPKHs.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122036146062630912/pl/ATmKczuyHx3c5XGW.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2122218279389594045",
+        "created_at": "2026-11-16T06:40:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122218279389594045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xf_shiho_mafuy…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/xf_shiho_mafuyu/status/2122036417446682811",
+              "start": 38,
+              "url": "https://t.co/fpTeMilvgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122218279389594045",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122036417446682811",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我觉得这里少数人懂我的幽默，后面那个转刀，是之前很火的曼尼汉堡店，追逐战， https://t.co/fpTeMilvgs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122036146062630912"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2122036417446682811",
+        "created_at": "2026-11-15T18:38:02.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:38:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122036417446682811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C4xg1JnMJt",
+              "end": 71,
+              "expanded_url": "https://x.com/XF_shiho_mafuyu/status/2122036417446682811/video/1",
+              "media_key": "13_2122036146062630912",
+              "start": 48,
+              "url": "https://t.co/C4xg1JnMJt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122036417446682811",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122036146062630912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 422,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "就是姐妹，我做了一小部分，先发一下，求投稿剧情，我的幽默细胞死了，没办法制作猎奇引人不适的剧情 https://t.co/C4xg1JnMJt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2122218279389594045",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1794161242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 217,
+          "like_count": 7005,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 2865
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

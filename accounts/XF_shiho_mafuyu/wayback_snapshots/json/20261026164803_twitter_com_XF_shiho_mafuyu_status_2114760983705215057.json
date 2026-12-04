@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2114759950560080065",
+    "created_at": "2026-10-26T16:48:03.000Z",
+    "display_text_range": [
+      16,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T17:48:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114760983705215057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1859523475670695941",
+          "start": 0,
+          "username": "yan93510742972"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114760983705215057",
+    "in_reply_to_user_id": "1859523475670695941",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114759950560080065",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yan93510742972 最喜欢的小画师更新了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2114759942276308993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVki9oia4AEpI8c.jpg",
+        "width": 1200
+      },
+      {
+        "height": 960,
+        "media_key": "3_2114759942293061632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVki9omagAAB0Lv.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2114759950560080065",
+        "created_at": "2026-10-26T16:48:03.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:48:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114760983705215057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1859523475670695941",
+              "start": 0,
+              "username": "yan93510742972"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114760983705215057",
+        "in_reply_to_user_id": "1859523475670695941",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114759950560080065",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yan93510742972 最喜欢的小画师更新了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114759942276308993",
+            "3_2114759942293061632"
+          ]
+        },
+        "author_id": "1859523475670695941",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2114759950560080065",
+        "created_at": "2026-10-26T16:43:57.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:43:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114759950560080065"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 6,
+              "tag": "texusiai"
+            },
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "エクシア"
+            },
+            {
+              "end": 27,
+              "start": 22,
+              "tag": "テキサス"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/osAFZlvuJW",
+              "end": 51,
+              "expanded_url": "https://x.com/yan93510742972/status/2114759950560080065/photo/1",
+              "media_key": "3_2114759942276308993",
+              "start": 28,
+              "url": "https://t.co/osAFZlvuJW"
+            },
+            {
+              "display_url": "pic.x.com/osAFZlvuJW",
+              "end": 51,
+              "expanded_url": "https://x.com/yan93510742972/status/2114759950560080065/photo/1",
+              "media_key": "3_2114759942293061632",
+              "start": 28,
+              "url": "https://t.co/osAFZlvuJW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114759950560080065",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114759942276308993"
+          },
+          {
+            "media_key": "3_2114759942293061632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的妈妈们\n#texusiai #エクシア #テキサス https://t.co/osAFZlvuJW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2114760983705215057",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 213,
+          "like_count": 6796,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2771
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-21T09:06:06.000Z",
+        "description": "元神牛逼",
+        "id": "1859523475670695941",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2114760231737811300",
+        "name": "ayy",
+        "pinned_tweet_id": "2022915454562603092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1859523475670695941/1766251370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024179549165277187/kJal29CB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 121,
+          "like_count": 12972,
+          "listed_count": 0,
+          "media_count": 644,
+          "tweet_count": 3418
+        },
+        "url": "",
+        "username": "yan93510742972",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2094795505012195328"
+      ],
+      "media_source_tweet_id": [
+        "2094795702605918535"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2113662126632153564",
+    "created_at": "2026-10-23T16:01:35.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T17:01:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113662126632153564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "303939260",
+          "start": 3,
+          "username": "GiFShitpost"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RwvxWj98iB",
+          "end": 40,
+          "expanded_url": "https://x.com/mileyvn_/status/2094795702605918535/photo/1",
+          "media_key": "16_2094795505012195328",
+          "start": 17,
+          "url": "https://t.co/RwvxWj98iB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113662126632153564",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2094795505012195328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 912
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113320735137739076",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GiFShitpost: https://t.co/RwvxWj98iB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 620,
+        "media_key": "16_2094795505012195328",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HRI1acFWQAAcaKn.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HRI1acFWQAAcaKn.mp4"
+          }
+        ],
+        "width": 620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2094795505012195328"
+          ],
+          "media_source_tweet_id": [
+            "2094795702605918535"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2113662126632153564",
+        "created_at": "2026-10-23T16:01:35.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113662126632153564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "303939260",
+              "start": 3,
+              "username": "GiFShitpost"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RwvxWj98iB",
+              "end": 40,
+              "expanded_url": "https://x.com/mileyvn_/status/2094795702605918535/photo/1",
+              "media_key": "16_2094795505012195328",
+              "start": 17,
+              "url": "https://t.co/RwvxWj98iB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113662126632153564",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2094795505012195328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 912
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113320735137739076",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GiFShitpost: https://t.co/RwvxWj98iB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2094795505012195328"
+          ],
+          "media_source_tweet_id": [
+            "2094795702605918535"
+          ]
+        },
+        "author_id": "303939260",
+        "conversation_id": "2113320735137739076",
+        "created_at": "2026-10-22T17:25:01.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113320735137739076"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RwvxWj98iB",
+              "end": 23,
+              "expanded_url": "https://x.com/mileyvn_/status/2094795702605918535/photo/1",
+              "media_key": "16_2094795505012195328",
+              "start": 0,
+              "url": "https://t.co/RwvxWj98iB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113320735137739076",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2094795505012195328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4149,
+          "impression_count": 263291,
+          "like_count": 15843,
+          "quote_count": 88,
+          "reply_count": 43,
+          "retweet_count": 912
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/RwvxWj98iB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2094795505012195328"
+          ]
+        },
+        "author_id": "1623021660352790530",
+        "conversation_id": "2094795702605918535",
+        "created_at": "2026-09-01T14:33:09.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-01T15:33:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2094795702605918535"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aPqw3yonW0",
+              "end": 92,
+              "expanded_url": "https://x.com/mileyvn_/status/2094795702605918535/photo/1",
+              "media_key": "16_2094795505012195328",
+              "start": 69,
+              "url": "https://t.co/aPqw3yonW0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2094795702605918535",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2094795505012195328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12108,
+          "impression_count": 1477287,
+          "like_count": 43440,
+          "quote_count": 370,
+          "reply_count": 236,
+          "retweet_count": 1772
+        },
+        "reply_settings": "everyone",
+        "text": "Working on one of the first 6/7 emotes today 😭\n\nI love this ych sm 🫶 https://t.co/aPqw3yonW0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2113662126632153564",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 214,
+          "like_count": 6735,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2741
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-23T17:28:22.000Z",
+        "description": "Everything cursed in GIF form. Meme history & unhinged shitposting 🤠|| Sometimes videos. Nothing owned by me || Runs by @7490",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 120,
+                "username": "7490"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/gifshitpost?ig…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/gifshitpost?igsh=ZTNmNzF4Z3NtbXVr&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/S1gUv46S9V"
+              }
+            ]
+          }
+        },
+        "id": "303939260",
+        "is_identity_verified": true,
+        "location": "click that follow button",
+        "most_recent_tweet_id": "2113654681083810127",
+        "name": "GIFs Shitpost ⚡️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/303939260/1766013083",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2190238327/cbx-jogo__93__normal.gif",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 154416,
+          "following_count": 1237,
+          "like_count": 23130,
+          "listed_count": 195,
+          "media_count": 11051,
+          "tweet_count": 15133
+        },
+        "url": "https://t.co/S1gUv46S9V",
+        "username": "GiFShitpost",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

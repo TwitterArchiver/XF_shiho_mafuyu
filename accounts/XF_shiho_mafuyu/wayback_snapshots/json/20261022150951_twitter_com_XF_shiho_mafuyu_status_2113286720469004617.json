@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597222604800",
+          "name": "Beauty/Hygiene - CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045905094",
+          "name": "Durex"
+        }
+      }
+    ],
+    "conversation_id": "2113286720469004617",
+    "created_at": "2026-10-22T15:09:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:09:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113286720469004617"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2755075077",
+          "start": 3,
+          "username": "emoforsen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113286720469004617",
+    "lang": "pl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4636
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112602420773814501",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @emoforsen: przejebane jest pracować w durex bo twoj szef przychodzi losowo cie wyruchac zeby przetestowac nowe prezerwatywy i to jest w…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597222604800",
+              "name": "Beauty/Hygiene - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045905094",
+              "name": "Durex"
+            }
+          }
+        ],
+        "conversation_id": "2113286720469004617",
+        "created_at": "2026-10-22T15:09:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113286720469004617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2755075077",
+              "start": 3,
+              "username": "emoforsen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113286720469004617",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4636
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112602420773814501",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @emoforsen: przejebane jest pracować w durex bo twoj szef przychodzi losowo cie wyruchac zeby przetestowac nowe prezerwatywy i to jest w…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2755075077",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597222604800",
+              "name": "Beauty/Hygiene - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045905094",
+              "name": "Durex"
+            }
+          }
+        ],
+        "conversation_id": "2112602420773814501",
+        "created_at": "2026-10-20T17:50:42.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112602420773814501"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112602420773814501",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6078,
+          "impression_count": 5438312,
+          "like_count": 112696,
+          "quote_count": 809,
+          "reply_count": 1147,
+          "retweet_count": 4636
+        },
+        "reply_settings": "everyone",
+        "text": "przejebane jest pracować w durex bo twoj szef przychodzi losowo cie wyruchac zeby przetestowac nowe prezerwatywy i to jest wpisane w umowie"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2113286720469004617",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 215,
+          "like_count": 6716,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2731
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-29T21:31:19.000Z",
+        "description": "selbstmord-saison\n\npv: @zukunftsfehler\nmnich era",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 23,
+                "username": "zukunftsfehler"
+              }
+            ]
+          }
+        },
+        "id": "2755075077",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113003162781004118",
+        "name": "emoforsen",
+        "pinned_tweet_id": "1992319749339103333",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2755075077/1748455814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107401333150011392/UJ3m69Nl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 819,
+          "following_count": 321,
+          "like_count": 78904,
+          "listed_count": 9,
+          "media_count": 1608,
+          "tweet_count": 10704
+        },
+        "url": "",
+        "username": "emoforsen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

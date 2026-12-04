@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2113284214133329955",
+    "created_at": "2026-10-22T14:59:54.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T15:59:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113284214133329955"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1954261194899927040",
+          "start": 3,
+          "username": "bnzhng32821"
+        },
+        {
+          "end": 33,
+          "id": "1724364575733161984",
+          "start": 17,
+          "username": "TheresaSan93017"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113284214133329955",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112984327122477075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bnzhng32821: @TheresaSan93017 等他们睡着了 煮一锅 辣椒油 加一斤白糖 往头上倒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2113284214133329955",
+        "created_at": "2026-10-22T14:59:54.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113284214133329955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1954261194899927040",
+              "start": 3,
+              "username": "bnzhng32821"
+            },
+            {
+              "end": 33,
+              "id": "1724364575733161984",
+              "start": 17,
+              "username": "TheresaSan93017"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113284214133329955",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112984327122477075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bnzhng32821: @TheresaSan93017 等他们睡着了 煮一锅 辣椒油 加一斤白糖 往头上倒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954261194899927040",
+        "conversation_id": "2112924537293775196",
+        "created_at": "2026-10-21T19:08:15.000Z",
+        "display_text_range": [
+          17,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T20:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112984327122477075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1724364575733161984",
+              "start": 0,
+              "username": "TheresaSan93017"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112984327122477075",
+        "in_reply_to_user_id": "1724364575733161984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 54245,
+          "like_count": 340,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112924537293775196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheresaSan93017 等他们睡着了 煮一锅 辣椒油 加一斤白糖 往头上倒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2113284214133329955",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233,
+          "following_count": 214,
+          "like_count": 6715,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2730
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T19:19:34.000Z",
+        "description": "",
+        "id": "1954261194899927040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112985532678443191",
+        "name": "彬 郑",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 1,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 15
+        },
+        "url": "",
+        "username": "bnzhng32821",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-14T09:52:17.000Z",
+        "description": "",
+        "id": "1724364575733161984",
+        "is_identity_verified": false,
+        "location": "6.5km",
+        "most_recent_tweet_id": "2113108726806933604",
+        "name": "炮总",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092550837696655360/iReyWMOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1284,
+          "following_count": 68,
+          "like_count": 469,
+          "listed_count": 3,
+          "media_count": 63,
+          "tweet_count": 439
+        },
+        "url": "",
+        "username": "TheresaSan93017",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2126158972755591660",
+    "created_at": "2026-11-27T03:39:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T04:39:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126158972755591660"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1126470462777610241",
+          "start": 3,
+          "username": "ArknightsEN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126158972755591660",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3729
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125892330670457119",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArknightsEN: A note sliding from her grasp, a gentle lean against a shoulder. Tread softly, speak low, and let her dream a little longe…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 675,
+        "media_key": "3_2125522712957530112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9fpVvbsAAabpu.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2126158972755591660",
+        "created_at": "2026-11-27T03:39:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126158972755591660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1126470462777610241",
+              "start": 3,
+              "username": "ArknightsEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126158972755591660",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3729
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125892330670457119",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArknightsEN: A note sliding from her grasp, a gentle lean against a shoulder. Tread softly, speak low, and let her dream a little longe…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125522712957530112"
+          ]
+        },
+        "author_id": "1126470462777610241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+              "id": "1310591085282910210",
+              "name": "Thanksgiving Day "
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+              "id": "1310591085282910210",
+              "name": "Thanksgiving Day "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+              "id": "1310591085282910210",
+              "name": "Thanksgiving Day "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2125892330670457119",
+        "created_at": "2026-11-26T10:00:03.000Z",
+        "display_text_range": [
+          0,
+          264
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125892330670457119"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 256,
+              "start": 246,
+              "tag": "Arknights"
+            },
+            {
+              "end": 264,
+              "start": 257,
+              "tag": "Yostar"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 184,
+              "id": "301333450",
+              "start": 174,
+              "username": "kumaekake"
+            }
+          ],
+          "urls": [
+            {
+              "description": "ｲﾗｽﾄﾚｰﾀｰ/FFBE幻影戦争/NieRﾘｨﾝｶﾈ/FF14/ｱｰｸﾅｲﾂ/転スラ/犬猫すき ◆リンクまとめ https://t.co/UYlwNMBkAs ◆依頼 https://t.co/F1Mo3mYpCN ◆リプは余裕がある時に返します ◆裏(@ushirokake)◆無断転載/AI学習禁止",
+              "display_url": "x.com/kumaekake",
+              "end": 209,
+              "expanded_url": "https://x.com/kumaekake",
+              "images": [
+                {
+                  "height": 480,
+                  "url": "https://pbs.twimg.com/news_img/2125892332356571136/E15jyPDd?format=jpg&name=orig",
+                  "width": 1440
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125892332356571136/E15jyPDd?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 186,
+              "status": 200,
+              "title": "Maeka (@kumaekake) on X",
+              "unwound_url": "https://x.com/kumaekake",
+              "url": "https://t.co/KJxynzOwr3"
+            },
+            {
+              "description": "Welcome to the official website of Arknights. Arknights is a strategic RPG mobile game with a fantasy theme.",
+              "display_url": "arknights.global/fankit",
+              "end": 244,
+              "expanded_url": "https://arknights.global/fankit",
+              "start": 221,
+              "status": 200,
+              "title": "Arknights",
+              "unwound_url": "https://arknights.global/fankit",
+              "url": "https://t.co/YLT0plW1gD"
+            },
+            {
+              "display_url": "pic.x.com/TDDUzU4OKb",
+              "end": 288,
+              "expanded_url": "https://x.com/ArknightsEN/status/2125892330670457119/photo/1",
+              "media_key": "3_2125522712957530112",
+              "start": 265,
+              "url": "https://t.co/TDDUzU4OKb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125892330670457119",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125522712957530112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2756,
+          "impression_count": 261364,
+          "like_count": 19773,
+          "quote_count": 158,
+          "reply_count": 29,
+          "retweet_count": 3729
+        },
+        "reply_settings": "everyone",
+        "text": "A note sliding from her grasp, a gentle lean against a shoulder. Tread softly, speak low, and let her dream a little longer.\nHappy Thanksgiving, Doctor!\n\nArtist info: Maeka (@kumaekake)\nhttps://t.co/KJxynzOwr3\n\nDownload: https://t.co/YLT0plW1gD\n\n#Arknights #Yostar https://t.co/TDDUzU4OKb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2126158972755591660",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1794161242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 217,
+          "like_count": 6986,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 2844
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-09T12:54:21.000Z",
+        "description": "Welcome to the official X of Arknights EN. #Arknights is a strategic RPG mobile game with a fantasy theme. Official Discord server: https://t.co/IRlBLgG09c",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 53,
+                "start": 43,
+                "tag": "Arknights"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/arknights",
+                "end": 155,
+                "expanded_url": "http://discord.gg/arknights",
+                "start": 132,
+                "url": "https://t.co/IRlBLgG09c"
+              }
+            ]
+          }
+        },
+        "id": "1126470462777610241",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2126149128883429703",
+        "name": "Arknights_EN",
+        "pinned_tweet_id": "2126149026990965225",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1126470462777610241/1794452549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1265563742626107392/zjjzBeIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 472063,
+          "following_count": 20,
+          "like_count": 261,
+          "listed_count": 1237,
+          "media_count": 5390,
+          "tweet_count": 6313
+        },
+        "url": "",
+        "username": "ArknightsEN",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

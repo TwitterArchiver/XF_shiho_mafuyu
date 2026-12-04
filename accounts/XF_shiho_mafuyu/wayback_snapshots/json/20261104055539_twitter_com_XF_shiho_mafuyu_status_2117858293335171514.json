@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2117858293335171514",
+    "created_at": "2026-11-04T05:55:39.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:55:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117858293335171514"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yan93510742972…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/yan93510742972/status/2116538230674014591",
+          "start": 5,
+          "url": "https://t.co/cJpq1ZRkcP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117858293335171514",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116538230674014591",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好看死了 https://t.co/cJpq1ZRkcP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2116538160486510592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV90PjlbcAAjSIE.jpg",
+        "width": 2500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2117858293335171514",
+        "created_at": "2026-11-04T05:55:39.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:55:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117858293335171514"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yan93510742972…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/yan93510742972/status/2116538230674014591",
+              "start": 5,
+              "url": "https://t.co/cJpq1ZRkcP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117858293335171514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116538230674014591",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好看死了 https://t.co/cJpq1ZRkcP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116538160486510592"
+          ]
+        },
+        "author_id": "1859523475670695941",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2116538230674014591",
+        "created_at": "2026-10-31T14:30:12.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:30:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116538230674014591"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "texusiai"
+            },
+            {
+              "end": 15,
+              "start": 10,
+              "tag": "エクシア"
+            },
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "テキサス"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E416cORKja",
+              "end": 51,
+              "expanded_url": "https://x.com/yan93510742972/status/2116538230674014591/photo/1",
+              "media_key": "3_2116538160486510592",
+              "start": 28,
+              "url": "https://t.co/E416cORKja"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116538230674014591",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116538160486510592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 57,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#texusiai #エクシア #テキサス\n万圣节快乐 https://t.co/E416cORKja"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2117858293335171514",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 212,
+          "like_count": 6862,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 2793
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-21T09:06:06.000Z",
+        "description": "元神牛逼",
+        "id": "1859523475670695941",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2117666820463501444",
+        "name": "ayy",
+        "pinned_tweet_id": "2022915454562603092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1859523475670695941/1766251370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024179549165277187/kJal29CB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 119,
+          "like_count": 13026,
+          "listed_count": 0,
+          "media_count": 646,
+          "tweet_count": 3437
+        },
+        "url": "",
+        "username": "yan93510742972",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

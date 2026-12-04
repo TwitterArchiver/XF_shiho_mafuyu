@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2126159541247357057",
+    "created_at": "2026-11-27T03:41:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T04:41:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126159541247357057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1747704021341683712",
+          "start": 3,
+          "username": "LinerFunction"
+        }
+      ],
+      "urls": [
+        {
+          "description": "简介：「你偶然撞见了一扇门，而你的心智就是那把钥匙。」《Overd；已有1名玩家向您推荐本视频，点击前往哔哩哔哩bilibili一起观看；更多实用攻略教学，爆笑沙雕集锦，你所不知道的游戏知识，热门游戏视频7*24小时持续更新,尽在哔哩哔哩bilibili 视频播放量 2、弹幕量 0、点赞数 1、投硬币枚数 0、收藏人数 0、转发人数 0, 视频作者 语法糖味涵籽酱, 作者简介 没有人能在我的技术水平里拥有与我相同级别的抽象艺术水平，相关视频：[芳沈手册]为抑郁症患者量身打造的精神药品记录app，城市废墟实验性视觉小说《Oblivion 2666》中文试玩版，devastate的浅谈，反社会人格的培养者，女孩为拯救遭受霸凌的你竟做出了这种事！视觉系病娇视觉小说Black Opium，【IGN】《Liminal Exit》公布预告，【转载】比Backrooms 後室更窒息！Kane Pixels 無解神作《The Oldest View》萬字級深度全解析【丁丁DingDing】，《OBLIVION 2666》电影感独立视觉小说，中年警探在深夜的恐怖遭遇||像素风独立游戏《snarl》与《teeth of glass》，你和那池核不会是同一个公司做的吧！，当你o了24t右美后：",
+          "display_url": "bili2233.cn/zzuzb0E",
+          "end": 103,
+          "expanded_url": "https://bili2233.cn/zzuzb0E",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 80,
+          "status": 200,
+          "title": "《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！",
+          "unwound_url": "https://www.bilibili.com/video/BV1uo1HzCEqU/?buvid=XO2BA3F20030585C0B65F26D22EA8208CA24A&from_spmid=default-value&is_story_h5=false&mid=iSfbRx8EjQhFgUsc17ZBmH8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=0e578835-ed96-425d-a647-b36ac2062e8d&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1795750541&unique_k=zzuzb0E&up_id=3493257256372598",
+          "url": "https://t.co/8kkiGh84CN"
+        },
+        {
+          "display_url": "t.co/qsyY",
+          "end": 139,
+          "start": 122,
+          "url": "https://t.co/qsyY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126159541247357057",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126158520194056622",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinerFunction: 我去孩子们B站过审了！\n\n【《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！-哔哩哔哩】 https://t.co/8kkiGh84CN\n\n@全体成员 三军听令，剧烈变形！ https://t.co/qsyY…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2126158504431878144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGh5RjWgAAn26L.png",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2126159541247357057",
+        "created_at": "2026-11-27T03:41:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:41:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126159541247357057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1747704021341683712",
+              "start": 3,
+              "username": "LinerFunction"
+            }
+          ],
+          "urls": [
+            {
+              "description": "简介：「你偶然撞见了一扇门，而你的心智就是那把钥匙。」《Overd；已有1名玩家向您推荐本视频，点击前往哔哩哔哩bilibili一起观看；更多实用攻略教学，爆笑沙雕集锦，你所不知道的游戏知识，热门游戏视频7*24小时持续更新,尽在哔哩哔哩bilibili 视频播放量 2、弹幕量 0、点赞数 1、投硬币枚数 0、收藏人数 0、转发人数 0, 视频作者 语法糖味涵籽酱, 作者简介 没有人能在我的技术水平里拥有与我相同级别的抽象艺术水平，相关视频：[芳沈手册]为抑郁症患者量身打造的精神药品记录app，城市废墟实验性视觉小说《Oblivion 2666》中文试玩版，devastate的浅谈，反社会人格的培养者，女孩为拯救遭受霸凌的你竟做出了这种事！视觉系病娇视觉小说Black Opium，【IGN】《Liminal Exit》公布预告，【转载】比Backrooms 後室更窒息！Kane Pixels 無解神作《The Oldest View》萬字級深度全解析【丁丁DingDing】，《OBLIVION 2666》电影感独立视觉小说，中年警探在深夜的恐怖遭遇||像素风独立游戏《snarl》与《teeth of glass》，你和那池核不会是同一个公司做的吧！，当你o了24t右美后：",
+              "display_url": "bili2233.cn/zzuzb0E",
+              "end": 103,
+              "expanded_url": "https://bili2233.cn/zzuzb0E",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 80,
+              "status": 200,
+              "title": "《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！",
+              "unwound_url": "https://www.bilibili.com/video/BV1uo1HzCEqU/?buvid=XO2BA3F20030585C0B65F26D22EA8208CA24A&from_spmid=default-value&is_story_h5=false&mid=iSfbRx8EjQhFgUsc17ZBmH8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=0e578835-ed96-425d-a647-b36ac2062e8d&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1795750541&unique_k=zzuzb0E&up_id=3493257256372598",
+              "url": "https://t.co/8kkiGh84CN"
+            },
+            {
+              "display_url": "t.co/qsyY",
+              "end": 139,
+              "start": 122,
+              "url": "https://t.co/qsyY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126159541247357057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126158520194056622",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinerFunction: 我去孩子们B站过审了！\n\n【《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！-哔哩哔哩】 https://t.co/8kkiGh84CN\n\n@全体成员 三军听令，剧烈变形！ https://t.co/qsyY…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126158504431878144"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "conversation_id": "2126158520194056622",
+        "created_at": "2026-11-27T03:37:47.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126158520194056622"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "简介：「你偶然撞见了一扇门，而你的心智就是那把钥匙。」《Overd；已有1名玩家向您推荐本视频，点击前往哔哩哔哩bilibili一起观看；更多实用攻略教学，爆笑沙雕集锦，你所不知道的游戏知识，热门游戏视频7*24小时持续更新,尽在哔哩哔哩bilibili 视频播放量 2、弹幕量 0、点赞数 1、投硬币枚数 0、收藏人数 0、转发人数 0, 视频作者 语法糖味涵籽酱, 作者简介 没有人能在我的技术水平里拥有与我相同级别的抽象艺术水平，相关视频：[芳沈手册]为抑郁症患者量身打造的精神药品记录app，城市废墟实验性视觉小说《Oblivion 2666》中文试玩版，devastate的浅谈，反社会人格的培养者，女孩为拯救遭受霸凌的你竟做出了这种事！视觉系病娇视觉小说Black Opium，【IGN】《Liminal Exit》公布预告，【转载】比Backrooms 後室更窒息！Kane Pixels 無解神作《The Oldest View》萬字級深度全解析【丁丁DingDing】，《OBLIVION 2666》电影感独立视觉小说，中年警探在深夜的恐怖遭遇||像素风独立游戏《snarl》与《teeth of glass》，你和那池核不会是同一个公司做的吧！，当你o了24t右美后：",
+              "display_url": "bili2233.cn/zzuzb0E",
+              "end": 84,
+              "expanded_url": "https://bili2233.cn/zzuzb0E",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126158525642502144/53okbzPp?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 61,
+              "status": 200,
+              "title": "《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！",
+              "unwound_url": "https://www.bilibili.com/video/BV1uo1HzCEqU/?buvid=XO2BA3F20030585C0B65F26D22EA8208CA24A&from_spmid=default-value&is_story_h5=false&mid=iSfbRx8EjQhFgUsc17ZBmH8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=0e578835-ed96-425d-a647-b36ac2062e8d&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1795750541&unique_k=zzuzb0E&up_id=3493257256372598",
+              "url": "https://t.co/8kkiGh84CN"
+            },
+            {
+              "display_url": "pic.x.com/qsyYaMxoIA",
+              "end": 126,
+              "expanded_url": "https://x.com/LinerFunction/status/2126158520194056622/photo/1",
+              "media_key": "3_2126158504431878144",
+              "start": 103,
+              "url": "https://t.co/qsyYaMxoIA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126158520194056622",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126158504431878144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我去孩子们B站过审了！\n\n【《OverdoseWiki》「小众题材视觉小说」■■■■它把我逼到了■■的地步！-哔哩哔哩】 https://t.co/8kkiGh84CN\n\n@全体成员 三军听令，剧烈变形！ https://t.co/qsyYaMxoIA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2126159541247357057",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1794161242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 217,
+          "like_count": 6991,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 2845
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-function",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function",
+                "start": 0,
+                "url": "https://t.co/GOWItROHKa"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2126159471621685464",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 86,
+          "like_count": 140,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 760
+        },
+        "url": "https://t.co/GOWItROHKa",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

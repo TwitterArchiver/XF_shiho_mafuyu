@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114305922499772416"
+      ],
+      "media_source_tweet_id": [
+        "2114305954116424126"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2114552615543750921",
+    "created_at": "2026-10-26T03:00:04.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:00:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114552615543750921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1992225800696086529",
+          "start": 3,
+          "username": "skui1426"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/c6laN5hwDm",
+          "end": 69,
+          "expanded_url": "https://x.com/skui1426/status/2114305954116424126/photo/1",
+          "media_key": "3_2114305922499772416",
+          "start": 46,
+          "url": "https://t.co/c6laN5hwDm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114552615543750921",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114305922499772416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114305954116424126",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @skui1426: 刚给小祥撸完几把，手上还残留着老公精液的味道，大黄狗担忧被发现 https://t.co/c6laN5hwDm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1170,
+        "media_key": "3_2114305922499772416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeGCNEagAAHFjT.jpg",
+        "width": 1980
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114305922499772416"
+          ],
+          "media_source_tweet_id": [
+            "2114305954116424126"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2114552615543750921",
+        "created_at": "2026-10-26T03:00:04.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114552615543750921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1992225800696086529",
+              "start": 3,
+              "username": "skui1426"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/c6laN5hwDm",
+              "end": 69,
+              "expanded_url": "https://x.com/skui1426/status/2114305954116424126/photo/1",
+              "media_key": "3_2114305922499772416",
+              "start": 46,
+              "url": "https://t.co/c6laN5hwDm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114552615543750921",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114305922499772416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114305954116424126",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @skui1426: 刚给小祥撸完几把，手上还残留着老公精液的味道，大黄狗担忧被发现 https://t.co/c6laN5hwDm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114305922499772416"
+          ]
+        },
+        "author_id": "1992225800696086529",
+        "conversation_id": "2114305954116424126",
+        "created_at": "2026-10-25T10:39:56.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:39:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114305954116424126"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c6laN5hwDm",
+              "end": 55,
+              "expanded_url": "https://x.com/skui1426/status/2114305954116424126/photo/1",
+              "media_key": "3_2114305922499772416",
+              "start": 32,
+              "url": "https://t.co/c6laN5hwDm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114305954116424126",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114305922499772416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 17815,
+          "like_count": 811,
+          "quote_count": 3,
+          "reply_count": 27,
+          "retweet_count": 48
+        },
+        "reply_settings": "following",
+        "text": "刚给小祥撸完几把，手上还残留着老公精液的味道，大黄狗担忧被发现 https://t.co/c6laN5hwDm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2114552615543750921",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 212,
+          "like_count": 6748,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2751
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T13:37:10.000Z",
+        "description": "丰川祥子草死三角初华（音）",
+        "id": "1992225800696086529",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114369927176143271",
+        "name": "祥初AV导演",
+        "pinned_tweet_id": "2093984143797317765",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992225800696086529/1791716044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108978854723543040/O4ie0BZj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 36,
+          "like_count": 1011,
+          "listed_count": 2,
+          "media_count": 116,
+          "tweet_count": 798
+        },
+        "url": "",
+        "username": "skui1426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

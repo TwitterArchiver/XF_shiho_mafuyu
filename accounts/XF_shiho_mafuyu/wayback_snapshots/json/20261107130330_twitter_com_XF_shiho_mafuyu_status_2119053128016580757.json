@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118987536571961344"
+      ],
+      "media_source_tweet_id": [
+        "2118987830479495601"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2119053128016580757",
+    "created_at": "2026-11-07T13:03:30.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:03:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119053128016580757"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1250940924269453312",
+          "start": 3,
+          "username": "Akitum10"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/R3uD48mZ9q",
+          "end": 58,
+          "expanded_url": "https://x.com/Akitum10/status/2118987830479495601/video/1",
+          "media_key": "13_2118987536571961344",
+          "start": 35,
+          "url": "https://t.co/R3uD48mZ9q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119053128016580757",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118987536571961344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 199
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118987830479495601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Akitum10: 若不是你突然闯进我生活　维什戴尔ver. https://t.co/R3uD48mZ9q"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26935,
+        "height": 1080,
+        "media_key": "13_2118987536571961344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118987536571961344/img/i9tkmr9bZl8_fo0j.jpg",
+        "public_metrics": {
+          "view_count": 5805
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118987536571961344/vid/avc1/320x320/Key01R9xXIAfuDG8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118987536571961344/vid/avc1/540x540/w0KrG7qj90R5pvyS.mp4?tag=14"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118987536571961344/vid/avc1/720x720/pVH_LmlgtSbvNi_3.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118987536571961344/pl/U5mKN0peaP0J6TwG.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118987536571961344"
+          ],
+          "media_source_tweet_id": [
+            "2118987830479495601"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2119053128016580757",
+        "created_at": "2026-11-07T13:03:30.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119053128016580757"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1250940924269453312",
+              "start": 3,
+              "username": "Akitum10"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/R3uD48mZ9q",
+              "end": 58,
+              "expanded_url": "https://x.com/Akitum10/status/2118987830479495601/video/1",
+              "media_key": "13_2118987536571961344",
+              "start": 35,
+              "url": "https://t.co/R3uD48mZ9q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119053128016580757",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118987536571961344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 199
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118987830479495601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Akitum10: 若不是你突然闯进我生活　维什戴尔ver. https://t.co/R3uD48mZ9q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118987536571961344"
+          ]
+        },
+        "author_id": "1250940924269453312",
+        "conversation_id": "2118987830479495601",
+        "created_at": "2026-11-07T08:44:02.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:44:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118987830479495601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R3uD48mZ9q",
+              "end": 44,
+              "expanded_url": "https://x.com/Akitum10/status/2118987830479495601/video/1",
+              "media_key": "13_2118987536571961344",
+              "start": 21,
+              "url": "https://t.co/R3uD48mZ9q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118987830479495601",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118987536571961344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 287,
+          "impression_count": 14397,
+          "like_count": 1507,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 199
+        },
+        "reply_settings": "everyone",
+        "text": "若不是你突然闯进我生活　维什戴尔ver. https://t.co/R3uD48mZ9q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2119053128016580757",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 214,
+          "like_count": 6894,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 2812
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-17T00:15:46.000Z",
+        "description": "イラスト(主にWiš'adel） とGraffiti\n動画もみてね。\nSkeb: https://t.co/84XmiLnKis\nマシュマロ: https://t.co/hJMUXIBEPy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Akitum10",
+                "end": 64,
+                "expanded_url": "https://skeb.jp/@Akitum10",
+                "start": 41,
+                "url": "https://t.co/84XmiLnKis"
+              },
+              {
+                "display_url": "x.gd/3iB7c",
+                "end": 95,
+                "expanded_url": "https://x.gd/3iB7c",
+                "start": 72,
+                "url": "https://t.co/hJMUXIBEPy"
+              }
+            ]
+          }
+        },
+        "id": "1250940924269453312",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2118988361289629800",
+        "name": "アキタム",
+        "pinned_tweet_id": "2039651158323835108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1250940924269453312/1747500272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1921946166499123200/Ns0V_CDI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2149,
+          "following_count": 359,
+          "like_count": 49418,
+          "listed_count": 7,
+          "media_count": 487,
+          "tweet_count": 6015
+        },
+        "url": "",
+        "username": "Akitum10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

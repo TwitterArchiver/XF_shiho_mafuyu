@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114851274361630720"
+      ],
+      "media_source_tweet_id": [
+        "2114851294796226865"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      }
+    ],
+    "conversation_id": "2114952470049042812",
+    "created_at": "2026-10-27T05:28:57.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T06:28:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114952470049042812"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 32,
+          "tag": "プロセカ"
+        },
+        {
+          "end": 46,
+          "start": 38,
+          "tag": "prsk_FA"
+        },
+        {
+          "end": 57,
+          "start": 47,
+          "tag": "君と彼女と彼女の恋"
+        },
+        {
+          "end": 65,
+          "start": 58,
+          "tag": "朝比奈まふゆ"
+        },
+        {
+          "end": 71,
+          "start": 66,
+          "tag": "曉山瑞希"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2070849332778299392",
+          "start": 3,
+          "username": "rain_k3fuv"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Io0bA2244x",
+          "end": 95,
+          "expanded_url": "https://x.com/rain_k3fuv/status/2114851294796226865/photo/1",
+          "media_key": "3_2114851274361630720",
+          "start": 72,
+          "url": "https://t.co/Io0bA2244x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114952470049042812",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114851274361630720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 401
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114851294796226865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rain_k3fuv: どれを選ぶ？\nあなたと彼女と彼\n#プロセカ #prsk_FA #君と彼女と彼女の恋 #朝比奈まふゆ #曉山瑞希 https://t.co/Io0bA2244x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114851274361630720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVl2B3EbcAA4hQJ.jpg",
+        "width": 1448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114851274361630720"
+          ],
+          "media_source_tweet_id": [
+            "2114851294796226865"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2114952470049042812",
+        "created_at": "2026-10-27T05:28:57.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114952470049042812"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 46,
+              "start": 38,
+              "tag": "prsk_FA"
+            },
+            {
+              "end": 57,
+              "start": 47,
+              "tag": "君と彼女と彼女の恋"
+            },
+            {
+              "end": 65,
+              "start": 58,
+              "tag": "朝比奈まふゆ"
+            },
+            {
+              "end": 71,
+              "start": 66,
+              "tag": "曉山瑞希"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2070849332778299392",
+              "start": 3,
+              "username": "rain_k3fuv"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Io0bA2244x",
+              "end": 95,
+              "expanded_url": "https://x.com/rain_k3fuv/status/2114851294796226865/photo/1",
+              "media_key": "3_2114851274361630720",
+              "start": 72,
+              "url": "https://t.co/Io0bA2244x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114952470049042812",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114851274361630720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 401
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114851294796226865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rain_k3fuv: どれを選ぶ？\nあなたと彼女と彼\n#プロセカ #prsk_FA #君と彼女と彼女の恋 #朝比奈まふゆ #曉山瑞希 https://t.co/Io0bA2244x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114851274361630720"
+          ]
+        },
+        "author_id": "2070849332778299392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2114851294796226865",
+        "created_at": "2026-10-26T22:46:55.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T23:46:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114851294796226865"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 30,
+              "start": 22,
+              "tag": "prsk_FA"
+            },
+            {
+              "end": 41,
+              "start": 31,
+              "tag": "君と彼女と彼女の恋"
+            },
+            {
+              "end": 49,
+              "start": 42,
+              "tag": "朝比奈まふゆ"
+            },
+            {
+              "end": 55,
+              "start": 50,
+              "tag": "曉山瑞希"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Io0bA2244x",
+              "end": 79,
+              "expanded_url": "https://x.com/rain_k3fuv/status/2114851294796226865/photo/1",
+              "media_key": "3_2114851274361630720",
+              "start": 56,
+              "url": "https://t.co/Io0bA2244x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114851294796226865",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114851274361630720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 332,
+          "impression_count": 17767,
+          "like_count": 2317,
+          "quote_count": 22,
+          "reply_count": 3,
+          "retweet_count": 401
+        },
+        "reply_settings": "everyone",
+        "text": "どれを選ぶ？\nあなたと彼女と彼\n#プロセカ #prsk_FA #君と彼女と彼女の恋 #朝比奈まふゆ #曉山瑞希 https://t.co/Io0bA2244x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2114952470049042812",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 214,
+          "like_count": 6809,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2776
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T12:39:27.000Z",
+        "description": "🎨Love",
+        "id": "2070849332778299392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114852126845485129",
+        "name": "眠りたい",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070849332778299392/1792242171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111444899057041408/PFm6DAHa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 25,
+          "like_count": 158,
+          "listed_count": 1,
+          "media_count": 9,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "rain_k3fuv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114348483016560640"
+      ],
+      "media_source_tweet_id": [
+        "2114348520471941526"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2114552221627265472",
+    "created_at": "2026-10-26T02:58:30.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T03:58:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114552221627265472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2112855011247931392",
+          "start": 3,
+          "username": "ExoticEducates"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RaH33ALViY",
+          "end": 75,
+          "expanded_url": "https://x.com/ExoticEducates/status/2114348520471941526/video/1",
+          "media_key": "13_2114348483016560640",
+          "start": 52,
+          "url": "https://t.co/RaH33ALViY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114552221627265472",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2114348483016560640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 220
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114348520471941526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ExoticEducates: Are you making this mistake…? 🤔 https://t.co/RaH33ALViY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8868,
+        "height": 1280,
+        "media_key": "13_2114348483016560640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114348483016560640/img/x4ddMn-0CRpS7qRS.jpg",
+        "public_metrics": {
+          "view_count": 90144
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114348483016560640/vid/avc1/320x568/dm0YrTKQPghQYF6a.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114348483016560640/vid/avc1/480x852/5NtXaSjikR4ESbDt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114348483016560640/vid/avc1/720x1280/z6Li22KUjiQzNo1w.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114348483016560640/pl/uaNXSeF2ujGEIBW2.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114348483016560640"
+          ],
+          "media_source_tweet_id": [
+            "2114348520471941526"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2114552221627265472",
+        "created_at": "2026-10-26T02:58:30.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:58:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114552221627265472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2112855011247931392",
+              "start": 3,
+              "username": "ExoticEducates"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RaH33ALViY",
+              "end": 75,
+              "expanded_url": "https://x.com/ExoticEducates/status/2114348520471941526/video/1",
+              "media_key": "13_2114348483016560640",
+              "start": 52,
+              "url": "https://t.co/RaH33ALViY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114552221627265472",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114348483016560640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 220
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114348520471941526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ExoticEducates: Are you making this mistake…? 🤔 https://t.co/RaH33ALViY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114348483016560640"
+          ]
+        },
+        "author_id": "2112855011247931392",
+        "conversation_id": "2114348520471941526",
+        "created_at": "2026-10-25T13:29:04.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:29:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114348520471941526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RaH33ALViY",
+              "end": 55,
+              "expanded_url": "https://x.com/ExoticEducates/status/2114348520471941526/video/1",
+              "media_key": "13_2114348483016560640",
+              "start": 32,
+              "url": "https://t.co/RaH33ALViY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114348520471941526",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114348483016560640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1092,
+          "impression_count": 204474,
+          "like_count": 2331,
+          "quote_count": 9,
+          "reply_count": 12,
+          "retweet_count": 220
+        },
+        "reply_settings": "everyone",
+        "text": "Are you making this mistake…? 🤔 https://t.co/RaH33ALViY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2114552221627265472",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 212,
+          "like_count": 6746,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2750
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T10:41:24.000Z",
+        "description": "Curiosity has no limits. Exploring the human experience, challenging perceptions & opening conversations others are afraid to have. 🧠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "Myslink.app/mrexotic",
+                "end": 23,
+                "expanded_url": "http://Myslink.app/mrexotic",
+                "start": 0,
+                "url": "https://t.co/3HMVIhwBOp"
+              }
+            ]
+          }
+        },
+        "id": "2112855011247931392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114348520471941526",
+        "name": "Ur Online Professor 👨‍🏫",
+        "pinned_tweet_id": "2113631371658944685",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112855011247931392/1792579708",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112857561779093504/gLr4ygZX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1692,
+          "following_count": 34,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 5
+        },
+        "url": "https://t.co/3HMVIhwBOp",
+        "username": "ExoticEducates",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

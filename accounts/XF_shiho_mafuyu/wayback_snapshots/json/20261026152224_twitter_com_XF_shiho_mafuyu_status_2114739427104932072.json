@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2114739427104932072",
+    "created_at": "2026-10-26T15:22:24.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:22:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114739427104932072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1863475810763767808",
+          "start": 3,
+          "username": "Oh_no_you_don1"
+        },
+        {
+          "end": 29,
+          "id": "2032822968200658944",
+          "start": 20,
+          "username": "succy445"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114739427104932072",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114659559973568819",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oh_no_you_don1: @succy445 The most cruel animal out there is human"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2114739427104932072",
+        "created_at": "2026-10-26T15:22:24.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:22:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114739427104932072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1863475810763767808",
+              "start": 3,
+              "username": "Oh_no_you_don1"
+            },
+            {
+              "end": 29,
+              "id": "2032822968200658944",
+              "start": 20,
+              "username": "succy445"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114739427104932072",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114659559973568819",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oh_no_you_don1: @succy445 The most cruel animal out there is human"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1863475810763767808",
+        "conversation_id": "2114440273724084258",
+        "created_at": "2026-10-26T10:05:02.000Z",
+        "display_text_range": [
+          10,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:05:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114659559973568819"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2032822968200658944",
+              "start": 0,
+              "username": "succy445"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114659559973568819",
+        "in_reply_to_user_id": "2032822968200658944",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33938,
+          "like_count": 240,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114440273724084258",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@succy445 The most cruel animal out there is human"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2114739427104932072",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 213,
+          "like_count": 6793,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2768
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-02T06:51:15.000Z",
+        "description": "Anime is life. Praise my goddess GAWR GURA 😭😭😋😋🤤🤤🙏🙏",
+        "id": "1863475810763767808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114721020208959882",
+        "name": "Warlord",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059700116588490755/RaGyL_oO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 745,
+          "like_count": 32030,
+          "listed_count": 2,
+          "media_count": 24,
+          "tweet_count": 3071
+        },
+        "url": "",
+        "username": "Oh_no_you_don1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T14:15:52.000Z",
+        "description": "God and @FCBarcelona 💙❤️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 8,
+                "username": "FCBarcelona"
+              }
+            ]
+          }
+        },
+        "id": "2032822968200658944",
+        "is_identity_verified": false,
+        "location": "TURN ON POST NOTIFICATIONS ",
+        "most_recent_tweet_id": "2114736113189330995",
+        "name": "SUCCYMHOORE",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032823262204628992/Z_VE3M-Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5238,
+          "following_count": 3274,
+          "like_count": 9070,
+          "listed_count": 3,
+          "media_count": 1090,
+          "tweet_count": 8206
+        },
+        "url": "",
+        "username": "succy445",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

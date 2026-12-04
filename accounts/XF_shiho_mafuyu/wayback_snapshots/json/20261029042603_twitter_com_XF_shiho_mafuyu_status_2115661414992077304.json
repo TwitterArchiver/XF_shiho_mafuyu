@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2115661414992077304",
+    "created_at": "2026-10-29T04:26:03.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:26:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115661414992077304"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shuuya_kikou/s…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/shuuya_kikou/status/2115437114431262971",
+          "start": 44,
+          "url": "https://t.co/w3H3TXJcAi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115661414992077304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115437114431262971",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这太可爱了，求，啊啊啊，淫叫发力，要这个手办，虽然我买不起，这个画的，太可爱了，完全😭 https://t.co/w3H3TXJcAi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115437103312199680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuK1l-a4AAKCuQ.jpg",
+        "width": 1632
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2115661414992077304",
+        "created_at": "2026-10-29T04:26:03.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:26:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115661414992077304"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shuuya_kikou/s…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/shuuya_kikou/status/2115437114431262971",
+              "start": 44,
+              "url": "https://t.co/w3H3TXJcAi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115661414992077304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115437114431262971",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这太可爱了，求，啊啊啊，淫叫发力，要这个手办，虽然我买不起，这个画的，太可爱了，完全😭 https://t.co/w3H3TXJcAi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115437103312199680"
+          ]
+        },
+        "author_id": "1642579822533836800",
+        "conversation_id": "2115437114431262971",
+        "created_at": "2026-10-28T13:34:45.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:34:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115437114431262971"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oNslrIkxfe",
+              "end": 39,
+              "expanded_url": "https://x.com/shuuya_kikou/status/2115437114431262971/photo/1",
+              "media_key": "3_2115437103312199680",
+              "start": 16,
+              "url": "https://t.co/oNslrIkxfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115437114431262971",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115437103312199680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 135,
+          "impression_count": 9045,
+          "like_count": 1363,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 172
+        },
+        "reply_settings": "everyone",
+        "text": "罗德小朋友的那个会有吗😭🙏🙏🙏 https://t.co/oNslrIkxfe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2115661414992077304",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 214,
+          "like_count": 6812,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2779
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-02T17:28:54.000Z",
+        "description": "純粋と真実を描いている ≡ Wiš'adel と音楽とコーヒー好きな人☕matsutakeneko@gmail.com",
+        "id": "1642579822533836800",
+        "is_identity_verified": false,
+        "location": "SAFE POINT",
+        "most_recent_tweet_id": "2115437114431262971",
+        "name": "紀行",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1642579822533836800/1779545193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086942792241344512/m7F2D7EE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7823,
+          "following_count": 237,
+          "like_count": 4901,
+          "listed_count": 32,
+          "media_count": 283,
+          "tweet_count": 453
+        },
+        "url": "",
+        "username": "shuuya_kikou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

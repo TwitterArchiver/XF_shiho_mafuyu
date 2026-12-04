@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118593989289074688"
+      ],
+      "media_source_tweet_id": [
+        "2118593997593809203"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2118741987130327436",
+    "created_at": "2026-11-06T16:27:08.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T17:27:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118741987130327436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1642579822533836800",
+          "start": 3,
+          "username": "shuuya_kikou"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ypzaFeUTQG",
+          "end": 41,
+          "expanded_url": "https://x.com/shuuya_kikou/status/2118593997593809203/photo/1",
+          "media_key": "3_2118593989289074688",
+          "start": 18,
+          "url": "https://t.co/ypzaFeUTQG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118741987130327436",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2118593989289074688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 185
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118593997593809203",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuuya_kikou: https://t.co/ypzaFeUTQG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1352,
+        "media_key": "3_2118593989289074688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbCAiraYAA7zrT.jpg",
+        "width": 1385
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118593989289074688"
+          ],
+          "media_source_tweet_id": [
+            "2118593997593809203"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2118741987130327436",
+        "created_at": "2026-11-06T16:27:08.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T17:27:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118741987130327436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1642579822533836800",
+              "start": 3,
+              "username": "shuuya_kikou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ypzaFeUTQG",
+              "end": 41,
+              "expanded_url": "https://x.com/shuuya_kikou/status/2118593997593809203/photo/1",
+              "media_key": "3_2118593989289074688",
+              "start": 18,
+              "url": "https://t.co/ypzaFeUTQG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118741987130327436",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118593989289074688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 185
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118593997593809203",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuuya_kikou: https://t.co/ypzaFeUTQG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118593989289074688"
+          ]
+        },
+        "author_id": "1642579822533836800",
+        "conversation_id": "2118593997593809203",
+        "created_at": "2026-11-06T06:39:05.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:39:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118593997593809203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ypzaFeUTQG",
+              "end": 23,
+              "expanded_url": "https://x.com/shuuya_kikou/status/2118593997593809203/photo/1",
+              "media_key": "3_2118593989289074688",
+              "start": 0,
+              "url": "https://t.co/ypzaFeUTQG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118593997593809203",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118593989289074688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 8882,
+          "like_count": 1745,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 185
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ypzaFeUTQG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n爱撸管",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "提瓦特",
+        "most_recent_tweet_id": "2118741987130327436",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 213,
+          "like_count": 6887,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 2806
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-02T17:28:54.000Z",
+        "description": "Wiš'adel と音楽とコーヒー好きな人☕matsutakeneko@gmail.com",
+        "id": "1642579822533836800",
+        "is_identity_verified": false,
+        "location": "SAFE POINT",
+        "most_recent_tweet_id": "2118593997593809203",
+        "name": "紀行",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1642579822533836800/1779545193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086942792241344512/m7F2D7EE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7991,
+          "following_count": 238,
+          "like_count": 5033,
+          "listed_count": 32,
+          "media_count": 297,
+          "tweet_count": 477
+        },
+        "url": "",
+        "username": "shuuya_kikou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

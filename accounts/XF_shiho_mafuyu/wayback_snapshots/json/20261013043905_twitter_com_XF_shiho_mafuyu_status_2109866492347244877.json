@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109710082389016577"
+      ],
+      "media_source_tweet_id": [
+        "2109710088374215130"
+      ]
+    },
+    "author_id": "2021200224388341760",
+    "conversation_id": "2109866492347244877",
+    "created_at": "2026-10-13T04:39:05.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T05:39:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109866492347244877"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1435254645706792968",
+          "start": 3,
+          "username": "kid_sppinarl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J3vOKmGxeB",
+          "end": 44,
+          "expanded_url": "https://x.com/kid_sppinarl/status/2109710088374215130/photo/1",
+          "media_key": "3_2109710082389016577",
+          "start": 21,
+          "url": "https://t.co/J3vOKmGxeB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109866492347244877",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2109710082389016577"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7579
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109710088374215130",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kid_sppinarl: ❄️ https://t.co/J3vOKmGxeB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1431,
+        "media_key": "3_2109710082389016577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUcyJGfbgAEgu-j.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109710082389016577"
+          ],
+          "media_source_tweet_id": [
+            "2109710088374215130"
+          ]
+        },
+        "author_id": "2021200224388341760",
+        "conversation_id": "2109866492347244877",
+        "created_at": "2026-10-13T04:39:05.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:39:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109866492347244877"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1435254645706792968",
+              "start": 3,
+              "username": "kid_sppinarl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J3vOKmGxeB",
+              "end": 44,
+              "expanded_url": "https://x.com/kid_sppinarl/status/2109710088374215130/photo/1",
+              "media_key": "3_2109710082389016577",
+              "start": 21,
+              "url": "https://t.co/J3vOKmGxeB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109866492347244877",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109710082389016577"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7579
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109710088374215130",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kid_sppinarl: ❄️ https://t.co/J3vOKmGxeB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109710082389016577"
+          ]
+        },
+        "author_id": "1435254645706792968",
+        "conversation_id": "2109710088374215130",
+        "created_at": "2026-10-12T18:17:36.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T19:17:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109710088374215130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J3vOKmGxeB",
+              "end": 26,
+              "expanded_url": "https://x.com/kid_sppinarl/status/2109710088374215130/photo/1",
+              "media_key": "3_2109710082389016577",
+              "start": 3,
+              "url": "https://t.co/J3vOKmGxeB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109710088374215130",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109710082389016577"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8216,
+          "impression_count": 547268,
+          "like_count": 86731,
+          "quote_count": 82,
+          "reply_count": 49,
+          "retweet_count": 7579
+        },
+        "reply_settings": "everyone",
+        "text": "❄️ https://t.co/J3vOKmGxeB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2109866492347244877",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 222,
+          "like_count": 6678,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2705
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-07T14:52:54.000Z",
+        "description": "雜多\nlol-💣All🔁❌主要-💣✨\npjsk-❄️All🔁❌\n    左右絕對固定 相手不固定\n       家1攻到底",
+        "id": "1435254645706792968",
+        "is_identity_verified": false,
+        "location": "Taiwan ",
+        "most_recent_tweet_id": "2109865487538790591",
+        "name": "嵐喵（ Kat)可悲同仁女",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1435254645706792968/1782803538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067594804314398720/EiJ05a4R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32269,
+          "following_count": 866,
+          "like_count": 95439,
+          "listed_count": 90,
+          "media_count": 2224,
+          "tweet_count": 16120
+        },
+        "url": "",
+        "username": "kid_sppinarl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

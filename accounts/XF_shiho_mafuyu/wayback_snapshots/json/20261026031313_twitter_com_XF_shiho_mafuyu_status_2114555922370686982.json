@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2021200224388341760",
+    "conversation_id": "2114555922370686982",
+    "created_at": "2026-10-26T03:13:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:13:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114555922370686982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112907934330130433",
+          "start": 3,
+          "username": "yukuuuu_5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114555922370686982",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 243
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114350102567584045",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yukuuuu_5: 即使我有精神病也愛我  \n即使我有憂鬱症也愛我  \n即使我有焦慮症也愛我  \n即使我有衝動控制障礙也愛我  \n即使我有妄想症也愛我  \n即使我有偏執狂晚期也愛我  \n即使我長得醜也愛我  \n即使我殺人也愛我  \n即使我做什麼也愛我  \n無條件地愛我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021200224388341760",
+        "conversation_id": "2114555922370686982",
+        "created_at": "2026-10-26T03:13:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:13:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114555922370686982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112907934330130433",
+              "start": 3,
+              "username": "yukuuuu_5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114555922370686982",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 243
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114350102567584045",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yukuuuu_5: 即使我有精神病也愛我  \n即使我有憂鬱症也愛我  \n即使我有焦慮症也愛我  \n即使我有衝動控制障礙也愛我  \n即使我有妄想症也愛我  \n即使我有偏執狂晚期也愛我  \n即使我長得醜也愛我  \n即使我殺人也愛我  \n即使我做什麼也愛我  \n無條件地愛我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112907934330130433",
+        "conversation_id": "2114350102567584045",
+        "created_at": "2026-10-25T13:35:21.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:35:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114350102567584045"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114350102567584045",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 10998,
+          "like_count": 671,
+          "quote_count": 13,
+          "reply_count": 30,
+          "retweet_count": 243
+        },
+        "reply_settings": "everyone",
+        "text": "即使我有精神病也愛我  \n即使我有憂鬱症也愛我  \n即使我有焦慮症也愛我  \n即使我有衝動控制障礙也愛我  \n即使我有妄想症也愛我  \n即使我有偏執狂晚期也愛我  \n即使我長得醜也愛我  \n即使我殺人也愛我  \n即使我做什麼也愛我  \n無條件地愛我  \n終生愛我  \n只愛我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T12:31:17.000Z",
+        "description": "=小风 直fo是暗恋泥\n\n长期画画卖艺\n人很善良非常闲可以找我闲聊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E9%A…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E9%A3%8E%E9%A3%8E",
+                "start": 0,
+                "url": "https://t.co/ORIb6CZokK"
+              }
+            ]
+          }
+        },
+        "id": "2021200224388341760",
+        "is_identity_verified": false,
+        "location": "氢溴酸右美沙芬",
+        "most_recent_tweet_id": "2114555922370686982",
+        "name": "小小小小风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021200224388341760/1783414004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047239920516034560/elpqfODP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 212,
+          "like_count": 6764,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 2758
+        },
+        "url": "https://t.co/ORIb6CZokK",
+        "username": "XF_shiho_mafuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T14:05:14.000Z",
+        "description": "地雷女/HK🇭🇰/請看自介再找我私聊/沒有fol我不要私我\n歡迎女孩子來找我\n不聊黃",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/8d13d2ec-fb01-…",
+                "end": 23,
+                "expanded_url": "https://lit.link/8d13d2ec-fb01-4ffa-89d2-21fb33275279",
+                "start": 0,
+                "url": "https://t.co/D9LCogvKQK"
+              }
+            ]
+          }
+        },
+        "id": "2112907934330130433",
+        "is_identity_verified": false,
+        "location": "你心中",
+        "most_recent_tweet_id": "2114546192466288700",
+        "name": "❧ʚ yuku ɞ ✿",
+        "pinned_tweet_id": "2113978313706504565",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112907934330130433/1792945307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112908211829477376/OBFeG-iQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 359,
+          "following_count": 37,
+          "like_count": 394,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 251
+        },
+        "url": "https://t.co/D9LCogvKQK",
+        "username": "yukuuuu_5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
